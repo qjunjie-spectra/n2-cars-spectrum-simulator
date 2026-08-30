@@ -65,6 +65,10 @@ Pressure affects the pressure-broadened theoretical response. At approximately a
 
 The simulator follows standard vibrational CARS theory for diatomic nitrogen, including Dunham rovibrational energies, nuclear-spin statistical weights, Placzek-Teller branch factors, resonant third-order susceptibility, pressure broadening, and instrument-function convolution. The native implementation was compared point-by-point with the validated MATLAB implementation before release; source formulas and code are intentionally not included in this distribution.
 
+## Citation requirement for publications
+
+If results generated with this software are used in a scholarly publication, please cite the exact software release used and all three publications listed in [`PUBLICATION_CITATIONS.md`](PUBLICATION_CITATIONS.md). These papers document the associated vibrational CARS methodology and its application to nitrogen-containing plasmas.
+
 ## Privacy
 
 The programs process only values supplied by the user. They do not read experimental spectra, contact a server, collect analytics, or embed author identity in exported files. See `PRIVACY.md`.
