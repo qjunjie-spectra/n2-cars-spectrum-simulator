@@ -1,0 +1,39 @@
+# Private implementation and local build inputs. Never publish these.
+/private_src/
+/native_src/
+/vendor/
+/tmp/
+/build/
+*.m
+*.mlx
+*.mlapp
+*.p
+*.asv
+
+# MATLAB Compiler artifacts that can contain local paths or build logs.
+*.prj
+*.log
+*.ctf
+*.exe.manifest
+/release/staging/
+
+# Source papers, experimental spectra, and local research data.
+*.pdf
+*.asc
+*.spe
+*.sif
+*.mat
+
+# Editor and OS metadata.
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# The curated binary distribution is allowed explicitly.
+!/release/
+!/release/*.exe
+!/release/*.zip
+!/release/*.txt
+!/release/SHA256SUMS.txt
